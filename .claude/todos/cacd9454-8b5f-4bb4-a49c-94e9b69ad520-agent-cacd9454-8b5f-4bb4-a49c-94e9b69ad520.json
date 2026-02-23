@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Create design_brief.md for Zutaten-Analyse dashboard",
+    "status": "completed",
+    "activeForm": "Creating design_brief.md for Zutaten-Analyse dashboard"
+  },
+  {
+    "content": "Update CSS variables in src/index.css",
+    "status": "completed",
+    "activeForm": "Updating CSS variables in src/index.css"
+  },
+  {
+    "content": "Add custom font to index.html",
+    "status": "completed",
+    "activeForm": "Adding custom font to index.html"
+  },
+  {
+    "content": "Implement Dashboard.tsx following design brief",
+    "status": "completed",
+    "activeForm": "Implementing Dashboard.tsx following design brief"
+  },
+  {
+    "content": "Build and verify no errors",
+    "status": "completed",
+    "activeForm": "Building and verifying no errors"
+  },
+  {
+    "content": "Deploy to GitHub",
+    "status": "in_progress",
+    "activeForm": "Deploying to GitHub"
+  }
+]
